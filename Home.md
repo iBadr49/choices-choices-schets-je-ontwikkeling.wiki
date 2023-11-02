@@ -1,5 +1,3 @@
 # Mijn ontwikkeling als frontender!
 
-- [Analyse]()
-
-- [Ontwerpen]()
+[Mijn Ontwikkeling]()
