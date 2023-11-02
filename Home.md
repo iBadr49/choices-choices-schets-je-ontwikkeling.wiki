@@ -1,3 +1,3 @@
-# Mijn ontwikkeling als frontender!
+# Het schetsen van mijn ontwikkeling ..
 
 ✏️ | [Mijn Ontwikkeling]()
