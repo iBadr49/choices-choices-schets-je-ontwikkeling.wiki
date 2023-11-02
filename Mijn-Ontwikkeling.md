@@ -21,6 +21,8 @@ Ik heb de opdracht voltooid en mijn tijdlijn met belangrijke mijlpalen, skills, 
 
 [image.wait.for.it]
 
+# My last piece (metafoor)
+Hieronder tekende ik een praatplaat waarin ik alle tekst weg liet en een metafoor schets maakte hoe ik dat doel zal bereiken. 
 
 
 
