@@ -24,9 +24,10 @@ Ik heb de opdracht voltooid en mijn tijdlijn met belangrijke mijlpalen, skills, 
 
 Hieronder heb ik een studiegenoot gevraagd wat zei denkt over mijn tijdlijn en ook gevraagd hoe ik deze skills kan realiseren en goed in worden en in het algemeen wat zei van mijn tijdlijn vindt.
 
-Antwoord zie je hieronder:
+**Antwoord** zie je hieronder:
 
-> ![IMG_3955](https://github.com/iBadr49/choices-choices-schets-je-ontwikkeling/assets/112857932/f88db070-9052-4c81-bb94-c4feb16020de)
+> <img src="https://github.com/iBadr49/choices-choices-schets-je-ontwikkeling/assets/112857932/f88db070-9052-4c81-bb94-c4feb16020de" width="50%">
+
 > _Marwa feedback_
 
 
