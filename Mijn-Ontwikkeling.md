@@ -31,7 +31,7 @@ Hieronder heb ik een studiegenoot gevraagd wat zei denkt over mijn tijdlijn en o
 > _Marwa feedback_
 
 
-# My last piece (metafoor)
+# My last piece (Puzzelbord)
 Hieronder tekende ik een praatplaat waarin ik alle tekst weg liet en een metafoor schets maakte hoe ik dat doel zal bereiken, now in mijn ogen  miss ik nog een puzzel stukje en een groot puzzelbord, puzzel stukje is bv: goedgekeurde assesments, alles wat ik nodig heb om mijn puzzel compleet te maken en het wordt compleet wanneer ik mijn diploma haal.
 
 > ![IMG-3933](https://github.com/iBadr49/choices-choices-schets-je-ontwikkeling/assets/112857932/c1baaf19-5df4-40a0-bead-3a49aa0ed1ef)
