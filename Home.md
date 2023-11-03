@@ -1,3 +1,3 @@
 # Het schetsen van mijn ontwikkeling ..
 
-✏️ | [Mijn Ontwikkeling]()
+✏️ | [Mijn Ontwikkeling](https://github.com/iBadr49/choices-choices-schets-je-ontwikkeling/wiki/Mijn-Ontwikkeling)
